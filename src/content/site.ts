@@ -5,9 +5,9 @@ export type Lang = "en" | "ar";
 
 export const profile = {
   name: { en: "Faris Abdusalam", ar: "فارس عبدالسلام" },
-  email: "", // PLACEHOLDER e.g. "faris@example.com"
-  linkedin: "", // PLACEHOLDER e.g. "https://www.linkedin.com/in/your-handle"
-  github: "", // PLACEHOLDER e.g. "https://github.com/your-handle"
+  email: "faris.a.mohamed3@gmail.com",
+  linkedin: "https://www.linkedin.com/in/faris-abdusalam",
+  github: "https://github.com",
   // Put your PDF at public/cv/faris-abdusalam-cv.pdf, then set this to "/cv/faris-abdusalam-cv.pdf"
   cvPath: "" as string,
   cvDownloadName: "Faris-Abdusalam-Front-End-Developer-CV.pdf",

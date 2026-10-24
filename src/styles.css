@@ -34,20 +34,20 @@
   --card: oklch(0.18 0.005 80);
   --card-foreground: oklch(0.95 0.008 85);
   --surface: oklch(0.205 0.006 80);
-  --primary: oklch(0.82 0.07 80);
+  --primary: lab(73.9802 29.8539 68.1053);
   --primary-foreground: oklch(0.16 0.006 80);
   --secondary: oklch(0.22 0.006 80);
   --secondary-foreground: oklch(0.95 0.008 85);
   --muted: oklch(0.22 0.006 80);
   --muted-foreground: oklch(0.7 0.012 80);
-  --accent: oklch(0.82 0.07 80);
+  --accent: lab(73.9802 29.8539 68.1053);
   --accent-foreground: oklch(0.16 0.006 80);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.82 0.07 80);
+  --ring: lab(73.9802 29.8539 68.1053);
   --font-display-active: "Instrument Serif", Georgia, serif;
   --font-sans-active: "Manrope", system-ui, sans-serif;
-  --gradient-glow: radial-gradient(60% 60% at 50% 40%, oklch(0.82 0.07 80 / 0.16), transparent 70%);
+  --gradient-glow: radial-gradient(60% 60% at 50% 40%, lab(73.9802 29.8539 68.1053 / 0.16), transparent 70%);
 }
 
 :root[lang="ar"] {
