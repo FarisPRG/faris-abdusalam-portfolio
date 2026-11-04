@@ -24,21 +24,54 @@ export type Project = {
   codeUrl?: string;
 };
 
-const ph = (n: number): Project => ({
-  placeholder: true,
-  title: { en: `Project ${n} — placeholder`, ar: `المشروع ${n} — نص مؤقت` },
-  description: {
-    en: "Replace with a short description of what this project is and what you built.",
-    ar: "استبدل هذا بوصف قصير للمشروع وما قمت ببنائه.",
+export const projects: Project[] = [
+  {
+    placeholder: false,
+    image: "/images/enaya-care.webp",
+    title: { en: "Enaya Care", ar: "عناية" },
+    description: {
+      en: "Brand website for a Saudi beauty and wellness company established in 2006, presenting three salon brands — Women, Men and Kids — across 20+ branches nationwide.",
+      ar: "موقع تعريفي لشركة سعودية للعناية والتجميل تأسست عام ٢٠٠٦، يقدّم ثلاث علامات — النساء والرجال والأطفال — في أكثر من ٢٠ فرعًا حول المملكة.",
+    },
+    features: {
+      en: [
+        "Editorial hero with a three-brand carousel",
+        "Branch presence across Riyadh, Jeddah, Makkah and Taif",
+        "Awards section and Zenoti online booking link",
+      ],
+      ar: [
+        "واجهة رئيسية أنيقة مع شريط تنقّل للعلامات الثلاث",
+        "استعراض الفروع في الرياض وجدة ومكة والطائف",
+        "قسم الجوائز مع رابط الحجز عبر Zenoti",
+      ],
+    },
+    tech: ["React", "Vite", "Tailwind CSS", "Server-Side Rendering"],
+    liveUrl: "https://enaya-care.vercel.app/",
   },
-  features: {
-    en: ["Key feature placeholder", "Key feature placeholder"],
-    ar: ["ميزة رئيسية مؤقتة", "ميزة رئيسية مؤقتة"],
+  {
+    placeholder: false,
+    image: "/images/regent-legacy.webp",
+    title: { en: "Regent Sama Al-Najah", ar: "ريجينت سما النجاح" },
+    description: {
+      en: "Website for an executive training institute in Riyadh delivering accredited programs and corporate advisory, in Arabic and English.",
+      ar: "موقع لمعهد تدريب تنفيذي في الرياض يقدّم برامج معتمدة واستشارات للشركات، بالعربية والإنجليزية.",
+    },
+    features: {
+      en: [
+        "Bilingual English / Arabic layout with a language toggle",
+        "Program catalogue with durations and enrollment details",
+        "Institute stats: professionals trained and corporate partners",
+      ],
+      ar: [
+        "تصميم ثنائي اللغة عربي / إنجليزي مع زر تبديل اللغة",
+        "كتالوج البرامج مع المدد والتفاصيل",
+        "أرقام المعهد: المتدربون والشركاء من الشركات",
+      ],
+    },
+    tech: ["React", "Vite", "Tailwind CSS", "RTL Support"],
+    liveUrl: "https://regent-legacy.vercel.app/",
   },
-  tech: ["HTML5", "CSS3", "JavaScript"],
-});
-
-export const projects: Project[] = [ph(1), ph(2), ph(3)];
+];
 
 export const t = {
   en: {
