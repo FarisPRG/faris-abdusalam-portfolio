@@ -169,7 +169,7 @@ function Index() {
         <section id="projects" className="border-t border-border">
           <div className="mx-auto max-w-6xl px-5 py-24 md:px-8 lg:py-32">
             <SectionHead eyebrow={c.projectsEyebrow} title={c.projectsTitle} lead={c.projectsLead} />
-            <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-14 grid gap-6 md:grid-cols-2">
               {projects.map((p, i) => (
                 <article key={i} className="reveal group flex flex-col overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-primary/40">
                   <div className="relative aspect-[16/10] overflow-hidden bg-surface">
