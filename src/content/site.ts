@@ -9,7 +9,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/faris-abdusalam",
   github: "https://github.com",
   // Put your PDF at public/cv/faris-abdusalam-cv.pdf, then set this to "/cv/faris-abdusalam-cv.pdf"
-  cvPath: "" as string,
+  cvPath: "/cv/faris-abdusalam-cv.pdf" as string,
   cvDownloadName: "Faris-Abdusalam-Front-End-Developer-CV.pdf",
 };
 
