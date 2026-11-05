@@ -81,6 +81,23 @@
   &.is-visible { opacity: 1; transform: none; }
 }
 
+.orb {
+  position: absolute; border-radius: 9999px; will-change: transform;
+  background: radial-gradient(circle at 35% 30%, color-mix(in oklab, var(--primary) 70%, transparent), color-mix(in oklab, var(--primary) 10%, transparent) 60%, transparent 72%);
+  filter: blur(2px);
+  animation: orb-drift 30s ease-in-out infinite alternate;
+}
+@keyframes orb-drift {
+  0% { transform: translate3d(0,0,0); }
+  50% { transform: translate3d(40px,-50px,0); }
+  100% { transform: translate3d(-30px,30px,0); }
+}
+.hero-halo { background: radial-gradient(circle, color-mix(in oklab, var(--primary) 22%, transparent), transparent 65%); filter: blur(30px); }
+.float-y { animation: float-y 7s ease-in-out infinite; }
+@keyframes float-y { 50% { transform: translateY(-10px); } }
+.orbit { animation: spin 40s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }

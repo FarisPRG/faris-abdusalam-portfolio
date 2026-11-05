@@ -2,6 +2,16 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, ArrowRight, Download, Github, Linkedin, Mail, Menu, X } from "lucide-react";
 import { profile, projects, t, type Lang } from "@/content/site";
+import logotype from "@/assets/faris-logotype.webp";
+
+const ORBS = [
+  { s: 220, x: "8%", y: "18%", d: 26, o: 0.18 },
+  { s: 120, x: "72%", y: "10%", d: 32, o: 0.22 },
+  { s: 300, x: "60%", y: "62%", d: 38, o: 0.12 },
+  { s: 70, x: "30%", y: "75%", d: 22, o: 0.3 },
+  { s: 40, x: "88%", y: "40%", d: 18, o: 0.4 },
+  { s: 90, x: "45%", y: "30%", d: 28, o: 0.15 },
+];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -141,6 +151,11 @@ function Index() {
         {/* HOME */}
         <section id="home" className="relative overflow-hidden">
           <div className="glow-bg pointer-events-none absolute inset-0" aria-hidden />
+          <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
+            {ORBS.map((b, i) => (
+              <span key={i} className="orb" style={{ width: b.s, height: b.s, insetInlineStart: b.x, top: b.y, opacity: b.o, animationDuration: `${b.d}s`, animationDelay: `-${i * 4}s` }} />
+            ))}
+          </div>
           <div className="relative mx-auto grid max-w-6xl gap-14 px-5 pb-24 pt-16 md:px-8 md:pt-24 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-20 lg:pb-32">
             <div className="reveal">
               <p className="mb-6 text-xs uppercase tracking-[0.3em] text-primary rtl:tracking-normal rtl:text-sm">{c.eyebrow}</p>
@@ -305,11 +320,14 @@ function ContactRow({ icon, label, value, href, pending, external }: { icon: Rea
 function HeroArt({ lang }: { lang: Lang }) {
   return (
     <div className="reveal relative mx-auto aspect-square w-full max-w-sm lg:max-w-none" aria-hidden>
+      <div className="hero-halo absolute inset-[8%] rounded-full" />
       <div className="absolute inset-0 rounded-full border border-border" />
       <div className="absolute inset-[12%] rounded-full border border-border" />
+      <div className="orbit absolute inset-[12%] rounded-full"><span className="absolute -top-1 start-1/2 size-2 rounded-full bg-primary" /></div>
       <div className="absolute inset-[26%] rounded-full border border-primary/30" />
-      <div className="absolute inset-[38%] flex items-center justify-center rounded-full bg-surface">
-        <span className="font-display text-5xl text-primary ltr-text">FA</span>
+      <div className="absolute inset-[26%] rounded-full bg-surface/60" />
+      <div className="absolute inset-0 flex items-center justify-center">
+        <img src={logotype} alt="" width={1100} height={461} decoding="async" className="float-y w-[78%] drop-shadow-[0_20px_40px_var(--background)]" />
       </div>
       <div className="absolute top-[10%] end-[2%] rounded-lg border border-border bg-card/90 px-4 py-3 text-xs backdrop-blur">
         <span className="ltr-text block font-mono text-primary">&lt;html lang="{lang}"&gt;</span>
